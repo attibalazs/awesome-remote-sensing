@@ -24,6 +24,7 @@ _Last updated: 2026-01_18_
 - [Sentinel Hub EO Browser](https://apps.sentinel-hub.com/eo-browser/) – Easy-to-use interface for Sentinel, Landsat, and MODIS (free tier for many EO use cases). [web:9]
 - [Google Earth Engine](https://earthengine.google.com/) – Multi-petabyte catalog of satellite imagery and geospatial datasets with planetary-scale analysis capabilities (free for research and non-commercial use). [web:9]
 - [Earth as Art](https://www.usgs.gov/media/images/set/earth-art) – Curated artistic satellite imagery from USGS. [web:9]
+- [Historic Aerial View](https://historicaerialview.com/) – Free web viewer for comparing historic aerial photos and old satellite imagery by year (1924–2026).
 
 ---
 
