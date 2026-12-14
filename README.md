@@ -67,6 +67,7 @@ The modern workflow focused on accessing data without downloading large files.
 - [Clay Foundation Model](https://clay-foundation.github.io/model/) – Open-source foundation model for Earth, providing EO embeddings for downstream tasks. [web:21][web:27]
 - [Solaris](https://github.com/CosmiQ/solaris) – Pipeline for deep learning on satellite imagery. [web:9]
 - [DeepForest](https://github.com/weecology/DeepForest) – Python package for tree crown detection in airborne RGB imagery. [web:9]
+- [FAIR-EO Hub](https://eodata.bvlabs.ai/ai4eo/) – Open catalogue of AI-ready Earth observation datasets for computer vision (classification, segmentation, object detection, change detection) with models and benchmark results.
 
 ### Foundation Models & Vision-Language
 
