@@ -46,6 +46,7 @@ The modern workflow focused on accessing data without downloading large files.
 - [GDAL](https://gdal.org/) – The “Swiss army knife” for geospatial data translation. [web:9]
 - [Orfeo Toolbox (OTB)](https://www.orfeo-toolbox.org/) – High-performance remote sensing image processing library. [web:9]
 - [rioxarray](https://corteva.github.io/rioxarray/) – Geospatial xarray extension powered by rasterio. [web:9]
+- [Blind-Intervals](https://github.com/nazeeh111/Blind-Intervals) - Sharp cumulative methane bounds and monitoring design from sparse remote observations.
 - [TorchGeo](https://github.com/microsoft/torchgeo) – PyTorch domain library providing datasets, samplers, and transforms for geospatial data. [web:13]
 - [RSGISLib](https://www.rsgislib.org/) – Python library focused on raster remote sensing processing and analysis. [web:37]
 - [xarray-spatial](https://github.com/makepath/xarray-spatial) – Fast raster-based spatial analytics built on xarray, Numba and Dask. [web:50][web:54]
